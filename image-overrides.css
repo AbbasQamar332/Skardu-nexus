@@ -1,0 +1,18 @@
+.brand-logo {
+  display: block;
+  width: 42px;
+  height: 42px;
+  object-fit: cover;
+}
+
+.brand-name {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.site-footer .brand-logo {
+  width: 42px;
+  height: 42px;
+}
